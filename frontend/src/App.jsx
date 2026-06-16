@@ -1,4 +1,3 @@
-// frontend/src/App.jsx
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, LineChart, Line, CartesianGrid, Legend } from 'recharts';
@@ -139,14 +138,14 @@ export default function App() {
             <div className="chart-wrap">
               <BarChart width={W} height={H} data={data}>
                 <XAxis dataKey="name" />
-                <YAxis />
+                <YAxis width={90}/>
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="Weather"      name="Weather"          fill="#4a90d9" radius={[2,2,0,0]} />
-                <Bar dataKey="Airline"      name="Airline"          fill="#e07b54" radius={[2,2,0,0]} />
                 <Bar dataKey="AirSystem"    name="Air system"       fill="#f0c040" radius={[2,2,0,0]} />
+                <Bar dataKey="Airline"      name="Airline"          fill="#e07b54" radius={[2,2,0,0]} />
                 <Bar dataKey="Security"     name="Security"         fill="#5aaa7a" radius={[2,2,0,0]} />
                 <Bar dataKey="LateAircraft" name="Late aircraft"    fill="#7c6fcd" radius={[2,2,0,0]} />
+                <Bar dataKey="Weather"      name="Weather"          fill="#4a90d9" radius={[2,2,0,0]} />
               </BarChart>
             </div>
           </div>
