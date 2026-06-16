@@ -1,0 +1,14 @@
+{"AIRLINE":"UA","avg_dep_delay":14.44,"avg_arr_delay":5.43}
+{"AIRLINE":"NK","avg_dep_delay":15.94,"avg_arr_delay":14.47}
+{"AIRLINE":"AA","avg_dep_delay":8.9,"avg_arr_delay":3.45}
+{"AIRLINE":"EV","avg_dep_delay":8.72,"avg_arr_delay":6.59}
+{"AIRLINE":"B6","avg_dep_delay":11.51,"avg_arr_delay":6.68}
+{"AIRLINE":"DL","avg_dep_delay":7.37,"avg_arr_delay":0.19}
+{"AIRLINE":"OO","avg_dep_delay":7.8,"avg_arr_delay":5.85}
+{"AIRLINE":"F9","avg_dep_delay":13.35,"avg_arr_delay":12.5}
+{"AIRLINE":"US","avg_dep_delay":6.14,"avg_arr_delay":3.71}
+{"AIRLINE":"MQ","avg_dep_delay":10.13,"avg_arr_delay":6.46}
+{"AIRLINE":"HA","avg_dep_delay":0.49,"avg_arr_delay":2.02}
+{"AIRLINE":"AS","avg_dep_delay":1.79,"avg_arr_delay":-0.98}
+{"AIRLINE":"VX","avg_dep_delay":9.02,"avg_arr_delay":4.74}
+{"AIRLINE":"WN","avg_dep_delay":10.58,"avg_arr_delay":4.37}
