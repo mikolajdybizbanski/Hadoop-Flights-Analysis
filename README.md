@@ -27,6 +27,11 @@ Navigate to the `hadoop-processing` directory and run the processing script. Mak
 
 ```bash
 cd ../hadoop-processing
+
+docker cp flights.csv hadoop-cluster-namenode-1:/tmp/flights.csv
+docker exec -it hadoop-cluster-namenode-1 hdfs dfs -mkdir -p /user/hadoop/aviation_data
+docker exec -it hadoop-cluster-namenode-1 hdfs dfs -put /tmp/flights.csv /user/hadoop/aviation_data/
+
 python process_flights.py
 ```
 
